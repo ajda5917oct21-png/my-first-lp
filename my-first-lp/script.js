@@ -158,6 +158,62 @@
   updateStatus();
   setInterval(updateStatus, 60 * 1000);
 
+  /* ---------- Contact form validation ---------- */
+  const contactForm = document.getElementById('contactForm');
+  const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  const fieldRules = [
+    {
+      input: document.getElementById('contactName'),
+      validate: (v) => (v ? '' : 'お名前を入力してください'),
+    },
+    {
+      input: document.getElementById('contactEmail'),
+      validate: (v) => {
+        if (!v) return 'メールアドレスを入力してください';
+        if (!EMAIL_RE.test(v)) return 'メールアドレスの形式が正しくありません（例：example@mori.cafe）';
+        return '';
+      },
+    },
+    {
+      input: document.getElementById('contactMessage'),
+      validate: (v) => (v ? '' : 'お問い合わせ内容を入力してください'),
+    },
+  ];
+
+  const checkField = ({ input, validate }) => {
+    const message = validate(input.value.trim());
+    const errorEl = document.getElementById(input.getAttribute('aria-describedby'));
+    errorEl.textContent = message;
+    input.setAttribute('aria-invalid', String(Boolean(message)));
+    return !message;
+  };
+
+  const clearField = ({ input }) => {
+    input.removeAttribute('aria-invalid');
+    document.getElementById(input.getAttribute('aria-describedby')).textContent = '';
+  };
+
+  // Once a field has been flagged, re-check it live as the user corrects it.
+  fieldRules.forEach((rule) => {
+    rule.input.addEventListener('input', () => {
+      if (rule.input.hasAttribute('aria-invalid')) checkField(rule);
+    });
+  });
+
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const results = fieldRules.map(checkField);
+    const firstInvalid = fieldRules.find((_, i) => !results[i]);
+    if (firstInvalid) {
+      firstInvalid.input.focus();
+      return;
+    }
+    alert('送信しました');
+    contactForm.reset();
+    fieldRules.forEach(clearField);
+  });
+
   /* ---------- Footer year ---------- */
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
