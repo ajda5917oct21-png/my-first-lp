@@ -33,6 +33,7 @@
           <li><a href="#concept" class="nav__link" data-scroll>Concept</a></li>
           <li><a href="#menu" class="nav__link" data-scroll>Menu</a></li>
           <li><a href="#access" class="nav__link" data-scroll>Access</a></li>
+          <li><a href="#contact" class="nav__link nav__link--ja" data-scroll>お問い合わせ</a></li>
         </ul>
       </nav>
     </div>
@@ -260,6 +261,41 @@
         </div>
       </div>
     </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__label reveal">Contact</p>
+          <h2 class="section__title reveal">お問い合わせ</h2>
+          <p class="section__desc reveal">ご予約・貸切のご相談、豆のご購入など、お気軽にお問い合わせください。</p>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-field">
+            <label class="form-field__label" for="contactName">お名前<span class="form-field__req">必須</span></label>
+            <input class="form-field__input" type="text" id="contactName" name="name" autocomplete="name" placeholder="森野 花子" aria-describedby="contactNameError">
+            <p class="form-field__error" id="contactNameError" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="contactEmail">メールアドレス<span class="form-field__req">必須</span></label>
+            <input class="form-field__input" type="email" id="contactEmail" name="email" autocomplete="email" inputmode="email" placeholder="example@mori.cafe" aria-describedby="contactEmailError">
+            <p class="form-field__error" id="contactEmailError" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field">
+            <label class="form-field__label" for="contactMessage">お問い合わせ内容<span class="form-field__req">必須</span></label>
+            <textarea class="form-field__input form-field__textarea" id="contactMessage" name="message" rows="6" placeholder="お問い合わせ内容をご記入ください" aria-describedby="contactMessageError"></textarea>
+            <p class="form-field__error" id="contactMessageError" aria-live="polite"></p>
+          </div>
+
+          <div class="contact-form__actions">
+            <button type="submit" class="btn btn--dark">送信する</button>
+          </div>
+        </form>
+      </div>
+    </section>
   </main>
 
   <!-- ===== Footer ===== -->
@@ -273,6 +309,7 @@
         <li><a href="#concept" data-scroll>Concept</a></li>
         <li><a href="#menu" data-scroll>Menu</a></li>
         <li><a href="#access" data-scroll>Access</a></li>
+        <li><a href="#contact" data-scroll>Contact</a></li>
       </ul>
       <small class="footer__copy">&copy; <span id="year"></span> CAFÉ MORI（架空の店舗です）</small>
     </div>
