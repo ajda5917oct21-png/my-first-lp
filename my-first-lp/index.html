@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="森の中のような静けさと、一杯のコーヒー。CAFÉ MORI 公式サイト。">
+  <title>CAFÉ MORI | 森のコーヒーショップ</title>
+  <meta name="claude:search" content="架空のコーヒーショップ CAFÉ MORI のランディングページ。森をイメージした深緑とコーヒーブラウンの配色で、ヒーロー、コンセプト、タブ切り替えのメニュー、簡易地図付きのアクセス情報を掲載。スムーススクロールのナビゲーション付きのカフェサイト。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Serif+JP:wght@300;400;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="logo" data-scroll>
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M16 3c-5 6-8 11-8 15a8 8 0 0 0 16 0c0-4-3-9-8-15z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 10v19" stroke="currentColor" stroke-width="1.4"/><path d="M16 17l-4-3M16 21l4-3" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+        </span>
+        <span class="logo__text">CAFÉ MORI</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link" data-scroll>Home</a></li>
+          <li><a href="#concept" class="nav__link" data-scroll>Concept</a></li>
+          <li><a href="#menu" class="nav__link" data-scroll>Menu</a></li>
+          <li><a href="#access" class="nav__link" data-scroll>Access</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__leaf hero__leaf--1"></div>
+        <div class="hero__leaf hero__leaf--2"></div>
+        <div class="hero__leaf hero__leaf--3"></div>
+        <div class="hero__light"></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Specialty Coffee &amp; Bake</p>
+        <h1 class="hero__title reveal">
+          <span class="hero__title-ja">森の静けさを、<br>一杯に。</span>
+          <span class="hero__title-en">CAFÉ MORI</span>
+        </h1>
+        <p class="hero__lead reveal">
+          木漏れ日の差し込む店内で、丁寧に淹れた一杯を。<br>
+          日常から少しだけ離れる、小さな森のような場所です。
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#menu" class="btn btn--primary" data-scroll>メニューを見る</a>
+          <a href="#access" class="btn btn--ghost" data-scroll>アクセス</a>
+        </div>
+      </div>
+
+      <div class="hero__cup reveal" aria-hidden="true">
+        <div class="steam"><span></span><span></span><span></span></div>
+        <div class="cup">
+          <div class="cup__body"><div class="cup__coffee"></div></div>
+          <div class="cup__handle"></div>
+        </div>
+        <div class="saucer"></div>
+      </div>
+
+      <a href="#concept" class="hero__scroll" data-scroll aria-label="下へスクロール">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+    </section>
+
+    <!-- ===== Concept ===== -->
+    <section class="section concept" id="concept">
+      <div class="container concept__grid">
+        <div class="concept__visual reveal" aria-hidden="true">
+          <div class="concept__frame">
+            <div class="concept__beans">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+          <p class="concept__since">since 2018</p>
+        </div>
+        <div class="concept__text">
+          <p class="section__label reveal">Concept</p>
+          <h2 class="section__title reveal">ゆっくり流れる時間を<br>味わうコーヒー</h2>
+          <p class="reveal">
+            CAFÉ MORI は、街の喧騒から一本入った路地にある小さなコーヒーショップです。
+            世界各地の農園から届く生豆を、店内の焙煎機で少量ずつ焙煎。
+            豆の個性がいちばん輝く温度と時間を見極め、一杯ずつハンドドリップでお淹れします。
+          </p>
+          <p class="reveal">
+            無垢材のテーブル、窓辺の観葉植物、ほのかに漂う焼き菓子の香り。
+            読書や考えごと、大切な人との会話に、どうぞゆっくりお過ごしください。
+          </p>
+          <ul class="concept__points reveal">
+            <li><strong>自家焙煎</strong><span>毎朝少量ずつ</span></li>
+            <li><strong>ハンドドリップ</strong><span>一杯ずつ丁寧に</span></li>
+            <li><strong>手づくり菓子</strong><span>国産小麦を使用</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Menu ===== -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__label reveal">Menu</p>
+          <h2 class="section__title reveal">メニュー</h2>
+          <p class="section__desc reveal">季節によって豆の種類が変わります。おすすめはスタッフにお気軽にお尋ねください。</p>
+        </div>
+
+        <div class="menu__tabs reveal" role="tablist">
+          <button class="menu__tab is-active" role="tab" aria-selected="true" data-tab="coffee">Coffee</button>
+          <button class="menu__tab" role="tab" aria-selected="false" data-tab="drink">Drink</button>
+          <button class="menu__tab" role="tab" aria-selected="false" data-tab="food">Food &amp; Sweets</button>
+        </div>
+
+        <!-- Coffee -->
+        <div class="menu__panel is-active" data-panel="coffee" role="tabpanel">
+          <article class="menu-card menu-card--featured reveal">
+            <div class="menu-card__img menu-card__img--drip" aria-hidden="true"></div>
+            <div class="menu-card__body">
+              <span class="menu-card__badge">Signature</span>
+              <h3 class="menu-card__name">森のブレンド</h3>
+              <p class="menu-card__en">Mori Blend</p>
+              <p class="menu-card__desc">エチオピアとグアテマラを合わせた看板ブレンド。ベリーのような華やかさと、チョコレートの余韻。</p>
+              <p class="menu-card__price">¥580</p>
+            </div>
+          </article>
+          <ul class="menu-list">
+            <li class="menu-item reveal"><div><h4>本日のシングルオリジン</h4><p>産地ごとの個性を楽しむ一杯</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥650〜</span></li>
+            <li class="menu-item reveal"><div><h4>カフェラテ</h4><p>エスプレッソ × なめらかなミルク</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥620</span></li>
+            <li class="menu-item reveal"><div><h4>カプチーノ</h4><p>ふんわりフォームミルク</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥600</span></li>
+            <li class="menu-item reveal"><div><h4>エスプレッソ</h4><p>シングル / ダブル</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥450</span></li>
+            <li class="menu-item reveal"><div><h4>水出しアイスコーヒー</h4><p>12時間かけて抽出</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥600</span></li>
+          </ul>
+        </div>
+
+        <!-- Drink -->
+        <div class="menu__panel" data-panel="drink" role="tabpanel" hidden>
+          <article class="menu-card menu-card--featured reveal">
+            <div class="menu-card__img menu-card__img--matcha" aria-hidden="true"></div>
+            <div class="menu-card__body">
+              <span class="menu-card__badge">Seasonal</span>
+              <h3 class="menu-card__name">抹茶ラテ</h3>
+              <p class="menu-card__en">Matcha Latte</p>
+              <p class="menu-card__desc">京都・宇治の石臼挽き抹茶を使用。ほろ苦さとミルクの甘みがやさしく広がります。</p>
+              <p class="menu-card__price">¥650</p>
+            </div>
+          </article>
+          <ul class="menu-list">
+            <li class="menu-item"><div><h4>ほうじ茶ラテ</h4><p>香ばしく、まろやかに</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥620</span></li>
+            <li class="menu-item"><div><h4>チャイ</h4><p>自家製スパイスシロップ</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥620</span></li>
+            <li class="menu-item"><div><h4>季節のフルーツソーダ</h4><p>旬の果実を自家製シロップに</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥680</span></li>
+            <li class="menu-item"><div><h4>オーガニック紅茶</h4><p>ダージリン / アールグレイ</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥580</span></li>
+          </ul>
+        </div>
+
+        <!-- Food -->
+        <div class="menu__panel" data-panel="food" role="tabpanel" hidden>
+          <article class="menu-card menu-card--featured reveal">
+            <div class="menu-card__img menu-card__img--cake" aria-hidden="true"></div>
+            <div class="menu-card__body">
+              <span class="menu-card__badge">Homemade</span>
+              <h3 class="menu-card__name">森のバスクチーズケーキ</h3>
+              <p class="menu-card__en">Basque Cheesecake</p>
+              <p class="menu-card__desc">表面はしっかり香ばしく、中はとろけるような口どけ。深煎りのコーヒーと相性抜群です。</p>
+              <p class="menu-card__price">¥550</p>
+            </div>
+          </article>
+          <ul class="menu-list">
+            <li class="menu-item"><div><h4>自家製スコーン</h4><p>クロテッドクリーム＆ジャム添え</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥480</span></li>
+            <li class="menu-item"><div><h4>季節のタルト</h4><p>旬のフルーツをたっぷりと</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥620</span></li>
+            <li class="menu-item"><div><h4>グラノーラボウル</h4><p>ヨーグルト・はちみつ・ナッツ</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥750</span></li>
+            <li class="menu-item"><div><h4>森のサンドイッチ</h4><p>ハーブチキン＆グリル野菜</p></div><span class="menu-item__dots"></span><span class="menu-item__price">¥950</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Access ===== -->
+    <section class="section access" id="access">
+      <div class="container">
+        <div class="section__head">
+          <p class="section__label reveal">Access</p>
+          <h2 class="section__title reveal">アクセス</h2>
+        </div>
+
+        <div class="access__grid">
+          <div class="access__map reveal" aria-label="周辺地図（イメージ）">
+            <svg viewBox="0 0 400 300" class="map" role="img" aria-labelledby="mapTitle">
+              <title id="mapTitle">CAFÉ MORI 周辺の簡易地図</title>
+              <rect width="400" height="300" fill="#efe9df"/>
+              <!-- park -->
+              <path d="M250 20 h130 v110 h-130z" fill="#cfd8c2" rx="8"/>
+              <circle cx="285" cy="55" r="10" fill="#a9b996"/><circle cx="320" cy="80" r="13" fill="#a9b996"/><circle cx="350" cy="50" r="9" fill="#a9b996"/><circle cx="300" cy="105" r="8" fill="#a9b996"/>
+              <text x="315" y="125" font-size="11" text-anchor="middle" fill="#6b7a5c">森の公園</text>
+              <!-- roads -->
+              <path d="M0 160 H400" stroke="#fff" stroke-width="22"/>
+              <path d="M140 0 V300" stroke="#fff" stroke-width="16"/>
+              <path d="M140 230 H400" stroke="#fff" stroke-width="9"/>
+              <!-- rail -->
+              <path d="M0 270 H400" stroke="#8c7b6b" stroke-width="4"/>
+              <path d="M0 270 H400" stroke="#efe9df" stroke-width="2" stroke-dasharray="8 8"/>
+              <rect x="30" y="256" width="80" height="28" rx="4" fill="#3d4a3a"/>
+              <text x="70" y="275" font-size="11" text-anchor="middle" fill="#fff">森ノ宮駅</text>
+              <!-- route -->
+              <path d="M110 262 C 140 262, 140 240, 150 230 L 228 230 L 228 210" fill="none" stroke="#b5835a" stroke-width="3" stroke-dasharray="6 5" class="map__route"/>
+              <text x="70" y="178" font-size="10" fill="#8c7b6b">けやき通り</text>
+              <!-- pin -->
+              <g class="map__pin" transform="translate(228 205)">
+                <path d="M0 0 C -14 -18 -14 -34 0 -38 C 14 -34 14 -18 0 0z" fill="#3d4a3a"/>
+                <circle cx="0" cy="-26" r="6" fill="#f6f1ea"/>
+              </g>
+              <text x="250" y="200" font-size="12" font-weight="600" fill="#3d4a3a">CAFÉ MORI</text>
+            </svg>
+            <p class="access__note">※ 地図はイメージです</p>
+          </div>
+
+          <div class="access__info reveal">
+            <dl class="info-list">
+              <div class="info-list__row">
+                <dt>住所</dt>
+                <dd>〒000-0000<br>森ノ宮市 木立町 1-2-3 けやきビル 1F</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>アクセス</dt>
+                <dd>森ノ宮駅 東口より徒歩 4 分</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>営業時間</dt>
+                <dd>平日 8:00 – 19:00<br>土日祝 9:00 – 18:00<span class="info-list__sub">（L.O. 閉店 30 分前）</span></dd>
+              </div>
+              <div class="info-list__row">
+                <dt>定休日</dt>
+                <dd>毎週水曜日</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>席数</dt>
+                <dd>24 席（テラス 6 席）</dd>
+              </div>
+              <div class="info-list__row">
+                <dt>電話</dt>
+                <dd>00-0000-0000</dd>
+              </div>
+            </dl>
+            <p class="open-status" id="openStatus" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#hero" class="logo logo--light" data-scroll>
+        <span class="logo__text">CAFÉ MORI</span>
+      </a>
+      <p class="footer__tagline">森の静けさを、一杯に。</p>
+      <ul class="footer__nav">
+        <li><a href="#concept" data-scroll>Concept</a></li>
+        <li><a href="#menu" data-scroll>Menu</a></li>
+        <li><a href="#access" data-scroll>Access</a></li>
+      </ul>
+      <small class="footer__copy">&copy; <span id="year"></span> CAFÉ MORI（架空の店舗です）</small>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="ページの先頭へ戻る">
+    <svg viewBox="0 0 24 24"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
